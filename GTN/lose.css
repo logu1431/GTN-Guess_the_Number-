@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 600px;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    background: url(/GTN/images/lossssssseee.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgb(12, 0, 0);
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+button {
+    font-size: 10px;
+    padding: 10px 20px;
+    border-radius: 8px 50px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+}

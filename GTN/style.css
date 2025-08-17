@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400..700;1,400..700&family=Pacifico&family=Playwrite+MX+Guides&display=swap');
+body{
+    
+    margin-top: 200px;
+    display: flex;
+    align-items: center;
+     justify-content: center;
+     flex-direction: column;
+     background-image:url(/GTN/images/whiiteeeeeeeeeeeeee.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+button{
+    margin-top: 20px;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 200px;
+    height: 60px;
+    border-radius: 20px 20px 20px 20px ;
+    box-shadow: 200px;
+    
+}
+
+.welcome{
+    font-family:cursive;
+    font-size:50px;
+    color: rgb(26, 26, 25);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    font-weight: 8000;
+    margin-bottom: 20px;
+
+}
+
+.name{
+    font-family: 'Dancing Script', serif;
+    font-size: 50px;
+    font-weight: 8000;
+    color: rgb(26, 26, 25);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    font-weight: 8000;
+    margin-bottom: 20px;
+}
+#startButton:hover{
+    background-color: rgb(15, 15, 15);
+    color: rgb(184, 180, 180);
+    cursor: pointer;
+    border-radius: 8px 50px;
+    width: 200px;
+    height: 60px;
+    font-size: 40px;
+
+}
